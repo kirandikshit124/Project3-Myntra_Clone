@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SHOPPING BAG</title>
+    <link rel="icon" href="./myntra_logo.svg"> 
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <h1 class="logo"><img src="./myntra_logo.svg" alt="logo"></h1>
+        <div class="nav-links">
+            <p><b>Bag---------->Address--------->Payment</b></p>
+        </div>
+        <div class="secure">
+            <span><img src="./100%.png" alt="security">100% SECURE</span>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <section class="left-section">
+            <div class="address-box">
+                <h3>Deliver to: <span class="user"><b>Kiran Dikshit</b></span></h3>
+                <p id="addressText">Arya College Of Engineering and IT, SP-42, RIICO Kukas, Jaipur</p>
+                <button class="change-btn" id="changeAddressBtn">CHANGE ADDRESS</button>
+            </div>
+            <div class="offers-box">
+                <h4>Available Offers</h4>
+                <p>10% Instant Discount on HDFC Bank Cards on min spend of ₹3500</p>
+                <a href="#">Show More</a>
+            </div>
+            <h3 class="cart-title"><input type="checkbox"> ITEMS SELECTED</h3>
+            <div class="cart-item">
+                <img src="./Top.png" alt="product">
+                <div class="item-details">
+                    <h4>Trendyol Cotton Crop Top</h4>
+                    <p>Size: M | Qty:
+                        <button class="qty-btn" id="dec">-</button>
+                        <span id="qty">1</span>
+                        <button class="qty-btn" id="inc">+</button>
+                    </p>
+                    <p><span class="price">₹607</span> <del>₹1599</del> <span class="offer">(62% OFF)</span></p>
+                    <small>14 days return | Delivery by 30 Oct 2025</small>
+                </div>
+            </div>
+        </section>
+        <aside class="right-section">
+            <div class="coupon-box">
+                <h4>COUPONS</h4>
+                <input type="text" id="couponInput" placeholder="Enter coupon code">
+                <button class="apply-btn" id="applyCoupon">Apply</button>
+                <p id="couponMsg"></p>
+            </div>
+
+            <div class="donation-box">
+                <h4>SUPPORT SOCIAL WORK IN INDIA</h4>
+                <div class="donation-options">
+                    <button class="donate-btn" data-amount="10">₹10</button>
+                    <button class="donate-btn" data-amount="20">₹20</button>
+                    <button class="donate-btn" data-amount="50">₹50</button>
+                    <button class="donate-btn" data-amount="100">₹100</button>
+                </div>
+                <p id="donationMsg"></p>
+            </div>
+
+            <div class="price-box">
+                <h4>PRICE DETAILS (1 Item)</h4>
+                <div class="price-row"><span>Total MRP</span><span id="mrp">₹1599</span></div>
+                <div class="price-row"><span>Discount on MRP</span><span class="green" id="discount">-₹992</span></div>
+                <div class="price-row"><span>Platform Fee</span><span>₹20</span></div>
+                <div class="price-row"><span>Donation</span><span id="donationAmount">₹0</span></div>
+                <hr>
+                <div class="price-row total"><strong>Total Amount</strong><strong id="total">₹627</strong></div>
+                <button class="place-btn" id="placeOrder">PLACE ORDER</button>
+            </div>
+        </aside>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
